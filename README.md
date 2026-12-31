@@ -24,6 +24,7 @@ Não precisa instalar nada: abra a aula no Colab e programe direto no navegador.
 | 4 | [Condicional `if` e `else`](lessons/04-conditionals-if-else.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/04-conditionals-if-else.ipynb) |
 | 5 | [Condicional `elif`](lessons/05-conditionals-elif.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/05-conditionals-elif.ipynb) |
 | 6 | [Repetição com `while`](lessons/06-while-loops.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/06-while-loops.ipynb) |
+| 7 | [Repetição aninhada](lessons/07-nested-loops.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/07-nested-loops.ipynb) |
 
 ## Sobre o projeto
 
