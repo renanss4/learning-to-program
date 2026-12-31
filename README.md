@@ -4,7 +4,7 @@
 
 Aulas e exercícios de lógica de programação em **Python**, em português, para quem está dando os primeiros passos.
 
-Cada aula é um notebook com uma teoria curta, exemplos para executar e exercícios resolvidos. As aulas estão sendo publicadas aos poucos, uma de cada vez.
+São 16 aulas, 6 provas e uma revisão, todas em notebooks. Cada aula tem uma teoria curta, exemplos para executar e exercícios resolvidos.
 
 ## Como estudar
 
@@ -49,6 +49,47 @@ Provas de semestres anteriores, para praticar sem consultar o material. A Prova 
 | [Prova 2 - 2022/1](exams/exam-2-2022-1.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/exams/exam-2-2022-1.ipynb) |
 | [Prova 2 - 2022/2](exams/exam-2-2022-2.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/exams/exam-2-2022-2.ipynb) |
 | [Prova 2 - 2023/1](exams/exam-2-2023-1.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/exams/exam-2-2023-1.ipynb) |
+
+## Como rodar no seu computador
+
+É opcional: tudo funciona no Colab. Para usar o Jupyter no seu computador, você precisa do Git e do Python (testado com a versão 3.12):
+
+```bash
+git clone https://github.com/renanss4/learning-to-program.git
+cd learning-to-program
+python3 -m venv .venv
+source .venv/bin/activate
+pip install notebook
+jupyter notebook
+```
+
+No Windows, troque a linha do `source` por `.venv\Scripts\activate`.
+
+## Como testar
+
+Com o ambiente virtual ativado:
+
+```bash
+pip install -r requirements-dev.txt
+ruff check .
+ruff format --check .
+pytest
+```
+
+O GitHub Actions roda os mesmos comandos a cada push na `main` e em cada pull request.
+
+## Decisões técnicas
+
+- **Notebooks no Colab:** quem está começando programa no navegador, sem instalar nada.
+- **Resoluções testadas:** os testes executam todas as células e conferem o resultado de cada exercício, inclusive com valores de limite e entradas inválidas.
+- **Execução sem o Jupyter:** os testes leem o arquivo do notebook e rodam as células direto no Python. Fica mais rápido e permite simular o que o aluno digita no `input`.
+- **Lint adaptado às aulas:** o ruff não sugere atalhos que ainda não foram ensinados e não formata os notebooks, para manter os comentários alinhados.
+
+## Limitações
+
+- A resolução só fica escondida no Colab. No GitHub e no Jupyter, ela aparece logo abaixo do exercício.
+- Os testes conferem as resoluções publicadas. Eles não corrigem as respostas do aluno.
+- Os testes não abrem o Colab. A aparência dos notebooks lá é conferida à mão.
 
 ## Sobre o projeto
 
