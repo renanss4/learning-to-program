@@ -11,6 +11,7 @@ Cada aula é um notebook com uma teoria curta, exemplos para executar e exercíc
 1. Siga as aulas em ordem: cada uma usa o que foi visto na anterior.
 2. Leia a teoria e execute os exemplos. Mude os valores e veja o que acontece.
 3. Tente resolver cada exercício antes de olhar a resolução. No Colab, ela fica escondida até você clicar.
+4. Depois das aulas, teste o que aprendeu com as provas.
 
 ## Aulas
 
@@ -35,13 +36,21 @@ Não precisa instalar nada: abra a aula no Colab e programe direto no navegador.
 | 15 | [Orientação a objetos](lessons/15-object-oriented-programming.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/15-object-oriented-programming.ipynb) |
 | 16 | [Herança](lessons/16-inheritance.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/16-inheritance.ipynb) |
 
+## Provas
+
+Provas de semestres anteriores, para praticar sem consultar o material. A Prova 1 cobre as aulas 1 a 10, e a Prova 2, as aulas 11 a 16.
+
+| Prova | Colab |
+| ----- | ----- |
+| [Prova 1 - Exercícios de revisão](exams/exam-1-review.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/exams/exam-1-review.ipynb) |
+
 ## Sobre o projeto
 
 Foi com estes exercícios que aprendi a programar, no início da faculdade. Este repositório reorganiza e revisa aqueles estudos para ajudar quem está começando agora.
 
 ## Créditos
 
-Os enunciados dos exercícios são de autoria do **Prof. Elder Rizzon Santos** e estão aqui com a autorização dele. Recomendo o [canal do professor](https://www.youtube.com/@ProfElder) e a [playlist de Introdução à Programação](https://youtube.com/playlist?list=PLgOsridJi6bPQw0GIbJPg4xxMOXLRMZqC).
+Os enunciados dos exercícios e das provas são de autoria do **Prof. Elder Rizzon Santos** e estão aqui com a autorização dele. Recomendo o [canal do professor](https://www.youtube.com/@ProfElder) e a [playlist de Introdução à Programação](https://youtube.com/playlist?list=PLgOsridJi6bPQw0GIbJPg4xxMOXLRMZqC).
 
 ## Licença
 

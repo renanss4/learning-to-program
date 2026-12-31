@@ -13,9 +13,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
 LESSONS = sorted((ROOT / 'lessons').glob('*.ipynb'))
+EXAMS = sorted((ROOT / 'exams').glob('*.ipynb'))
 
 SOLUTION_TITLE = '# @title Resolução'
-EXERCISE_HEADING = re.compile(r'### Exercício (\d+)')
+EXERCISE_HEADING = re.compile(r'### (?:Exercício|Questão) ([\d.]+)')
 
 
 def read_cells(path):
@@ -26,25 +27,29 @@ def read_cells(path):
     ]
 
 
+def exercise_number(source):
+    """Return the number in an exercise heading, such as 3 or '3.1', or None in other texts."""
+    heading = EXERCISE_HEADING.match(source)
+    if heading is None:
+        return None
+    number = heading.group(1)
+    return int(number) if number.isdigit() else number
+
+
 def exercise_numbers(path):
     """Return the exercise numbers, in the order they appear in the notebook."""
-    headings = (
-        EXERCISE_HEADING.match(source)
-        for cell_type, source, _ in read_cells(path)
-        if cell_type == 'markdown'
-    )
-    return [int(heading.group(1)) for heading in headings if heading]
+    numbers = [exercise_number(source) for _, source, _ in read_cells(path)]
+    return [number for number in numbers if number is not None]
 
 
 def solutions(path):
     """Return a dictionary with the source of the solution of each exercise."""
     found = {}
     exercise = None
-    for cell_type, source, _ in read_cells(path):
-        heading = EXERCISE_HEADING.match(source)
-        if cell_type == 'markdown' and heading:
-            exercise = int(heading.group(1))
-        elif cell_type == 'code' and source.startswith(SOLUTION_TITLE):
+    for _, source, _ in read_cells(path):
+        if exercise_number(source) is not None:
+            exercise = exercise_number(source)
+        elif source.startswith(SOLUTION_TITLE):
             found[exercise] = source
     return found
 
