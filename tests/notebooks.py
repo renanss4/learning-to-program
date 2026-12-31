@@ -81,13 +81,16 @@ def run_cell(source, namespace=None, inputs=()):
 
 
 def run_solutions(path, last_exercise):
-    """Run the solutions in order, up to `last_exercise`, and return the names they define.
+    """Run the code cells in order, up to the solution of `last_exercise`.
 
-    A solution may use functions from the previous ones, or define again a function that
-    has the same name.
+    Return the names they define. A solution may use the functions and the data defined in
+    the previous cells, or define again a function that has the same name.
     """
+    last_solution = solutions(path)[last_exercise]
     namespace = {}
-    for exercise, source in solutions(path).items():
-        if exercise <= last_exercise:
+    for cell_type, source, _ in read_cells(path):
+        if cell_type == 'code':
             run_cell(source, namespace)
+        if source == last_solution:
+            break
     return namespace
