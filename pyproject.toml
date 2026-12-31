@@ -9,6 +9,10 @@ target-version = "py310"
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "N", "UP", "B", "SIM"]
 
+[tool.ruff.lint.per-file-ignores]
+# SIM suggests shortcuts, such as the ternary operator, that the lessons have not taught yet
+"*.ipynb" = ["SIM"]
+
 [tool.ruff.format]
 quote-style = "single"
 # The notebooks align comments on purpose, to make the examples easier to read
