@@ -78,3 +78,16 @@ def run_cell(source, namespace=None, inputs=()):
             if value is not None:
                 print(repr(value))
     return output.getvalue().rstrip('\n')
+
+
+def run_solutions(path, last_exercise):
+    """Run the solutions in order, up to `last_exercise`, and return the names they define.
+
+    A solution may use functions from the previous ones, or define again a function that
+    has the same name.
+    """
+    namespace = {}
+    for exercise, source in solutions(path).items():
+        if exercise <= last_exercise:
+            run_cell(source, namespace)
+    return namespace
