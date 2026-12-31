@@ -26,6 +26,7 @@ Não precisa instalar nada: abra a aula no Colab e programe direto no navegador.
 | 6 | [Repetição com `while`](lessons/06-while-loops.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/06-while-loops.ipynb) |
 | 7 | [Repetição aninhada](lessons/07-nested-loops.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/07-nested-loops.ipynb) |
 | 8 | [Funções](lessons/08-functions.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/08-functions.ipynb) |
+| 9 | [Usando listas](lessons/09-using-lists.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/09-using-lists.ipynb) |
 
 ## Sobre o projeto
 
