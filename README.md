@@ -19,6 +19,7 @@ Não precisa instalar nada: abra a aula no Colab e programe direto no navegador.
 | # | Aula | Colab |
 | - | ---- | ----- |
 | 1 | [Expressões Aritméticas](lessons/01-arithmetic-expressions.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/01-arithmetic-expressions.ipynb) |
+| 2 | [Variáveis, Entrada e Saída](lessons/02-variables-input-output.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/02-variables-input-output.ipynb) |
 
 ## Sobre o projeto
 

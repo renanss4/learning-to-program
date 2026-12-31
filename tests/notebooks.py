@@ -49,12 +49,22 @@ def solutions(path):
     return found
 
 
-def run_cell(source, namespace=None):
+def run_cell(source, namespace=None, inputs=()):
     """Run a code cell and return what it shows.
 
     Like in a notebook, the value of an expression in the last line is also shown.
+    Each call to `input` receives the next value of `inputs`, and the output has the
+    prompt followed by that value, as if someone had typed it.
     """
     namespace = {} if namespace is None else namespace
+    typed_values = iter(inputs)
+
+    def fake_input(prompt=''):
+        value = str(next(typed_values))
+        print(f'{prompt}{value}')
+        return value
+
+    namespace['input'] = fake_input
     tree = ast.parse(source)
     last_expression = None
     if tree.body and isinstance(tree.body[-1], ast.Expr):

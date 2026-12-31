@@ -1,5 +1,7 @@
 """Checks that apply to every notebook."""
 
+from itertools import repeat
+
 import pytest
 from notebooks import LESSONS, ROOT, exercise_numbers, read_cells, run_cell, solutions
 
@@ -13,7 +15,7 @@ def test_all_code_cells_run_in_order(path):
     namespace = {}
     for cell_type, source, _ in read_cells(path):
         if cell_type == 'code':
-            run_cell(source, namespace)
+            run_cell(source, namespace, inputs=repeat('1'))
 
 
 @every_lesson
