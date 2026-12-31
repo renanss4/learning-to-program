@@ -1,11 +1,14 @@
 """Checks that apply to every notebook."""
 
-from itertools import repeat
+from itertools import cycle
 
 import pytest
 from notebooks import LESSONS, ROOT, exercise_numbers, read_cells, run_cell, solutions
 
 COLAB_URL = 'https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/'
+
+# The zeros end the loops that read values until the user types 0
+TYPED_VALUES = ['1', '1', '1', '1', '1', '0']
 
 every_lesson = pytest.mark.parametrize('path', LESSONS, ids=lambda path: path.stem)
 
@@ -15,7 +18,7 @@ def test_all_code_cells_run_in_order(path):
     namespace = {}
     for cell_type, source, _ in read_cells(path):
         if cell_type == 'code':
-            run_cell(source, namespace, inputs=repeat('1'))
+            run_cell(source, namespace, inputs=cycle(TYPED_VALUES))
 
 
 @every_lesson
