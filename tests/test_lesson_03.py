@@ -13,6 +13,7 @@ SOLUTIONS = solutions(ROOT / 'lessons' / '03-relational-logical-expressions.ipyn
         (1, [5, -1], 'False'),
         (1, [5, 5], 'False'),
         (2, [1, 4], 'True'),
+        (2, [4, 1], 'True'),
         (2, [1, -5], 'False'),
         (2, [-1, 5], 'False'),
         (2, [0, 5], 'False'),
