@@ -22,6 +22,7 @@ Não precisa instalar nada: abra a aula no Colab e programe direto no navegador.
 | 2 | [Variáveis, Entrada e Saída](lessons/02-variables-input-output.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/02-variables-input-output.ipynb) |
 | 3 | [Expressões Relacionais e Lógicas](lessons/03-relational-logical-expressions.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/03-relational-logical-expressions.ipynb) |
 | 4 | [Condicional `if` e `else`](lessons/04-conditionals-if-else.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/04-conditionals-if-else.ipynb) |
+| 5 | [Condicional `elif`](lessons/05-conditionals-elif.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/05-conditionals-elif.ipynb) |
 
 ## Sobre o projeto
 
