@@ -1,5 +1,7 @@
 # learning-to-program
 
+[![CI](https://github.com/renanss4/learning-to-program/actions/workflows/ci.yml/badge.svg)](https://github.com/renanss4/learning-to-program/actions/workflows/ci.yml)
+
 Aulas e exercícios de lógica de programação em **Python**, em português, para quem está dando os primeiros passos.
 
 Cada aula é um notebook com uma teoria curta, exemplos para executar e exercícios resolvidos. As aulas estão sendo publicadas aos poucos, uma de cada vez.
