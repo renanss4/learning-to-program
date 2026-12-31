@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent.parent
 LESSONS = sorted((ROOT / 'lessons').glob('*.ipynb'))
 
-SOLUTION_TITLE = '# @title Resolução { display-mode: "form" }'
+SOLUTION_TITLE = '# @title Resolução'
 EXERCISE_HEADING = re.compile(r'### Exercício (\d+)')
 
 
