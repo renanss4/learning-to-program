@@ -8,7 +8,15 @@ Cada aula é um notebook com uma teoria curta, exemplos para executar e exercíc
 
 1. Siga as aulas em ordem: cada uma usa o que foi visto na anterior.
 2. Leia a teoria e execute os exemplos. Mude os valores e veja o que acontece.
-3. Tente resolver cada exercício antes de olhar a resolução.
+3. Tente resolver cada exercício antes de olhar a resolução. No Colab, ela fica escondida até você clicar.
+
+## Aulas
+
+Não precisa instalar nada: abra a aula no Colab e programe direto no navegador.
+
+| # | Aula | Colab |
+| - | ---- | ----- |
+| 1 | [Expressões Aritméticas](lessons/01-arithmetic-expressions.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/lessons/01-arithmetic-expressions.ipynb) |
 
 ## Sobre o projeto
 
