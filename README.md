@@ -1,1 +1,23 @@
 # learning-to-program
+
+Aulas e exercícios de lógica de programação em **Python**, em português, para quem está dando os primeiros passos.
+
+Cada aula é um notebook com uma teoria curta, exemplos para executar e exercícios resolvidos. As aulas estão sendo publicadas aos poucos, uma de cada vez.
+
+## Como estudar
+
+1. Siga as aulas em ordem: cada uma usa o que foi visto na anterior.
+2. Leia a teoria e execute os exemplos. Mude os valores e veja o que acontece.
+3. Tente resolver cada exercício antes de olhar a resolução.
+
+## Sobre o projeto
+
+Foi com estes exercícios que aprendi a programar, no início da faculdade. Este repositório reorganiza e revisa aqueles estudos para ajudar quem está começando agora.
+
+## Créditos
+
+Os enunciados dos exercícios são de autoria do **Prof. Elder Rizzon Santos** e estão aqui com a autorização dele. Recomendo o [canal do professor](https://www.youtube.com/@ProfElder) e a [playlist de Introdução à Programação](https://youtube.com/playlist?list=PLgOsridJi6bPQw0GIbJPg4xxMOXLRMZqC).
+
+## Licença
+
+O código e os textos de minha autoria estão sob a [licença MIT](LICENSE.md). Ela não se aplica aos enunciados, que pertencem ao Prof. Elder Rizzon Santos.
