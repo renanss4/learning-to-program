@@ -44,6 +44,7 @@ Provas de semestres anteriores, para praticar sem consultar o material. A Prova 
 | ----- | ----- |
 | [Prova 1 - Exercícios de revisão](exams/exam-1-review.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/exams/exam-1-review.ipynb) |
 | [Prova 1 - 2022/1](exams/exam-1-2022-1.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/exams/exam-1-2022-1.ipynb) |
+| [Prova 1 - 2022/2](exams/exam-1-2022-2.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/renanss4/learning-to-program/blob/main/exams/exam-1-2022-2.ipynb) |
 
 ## Sobre o projeto
 
